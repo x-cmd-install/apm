@@ -33,27 +33,27 @@ Total: **1,134,676** lines of code across **4378** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.39.1` (2026-11-26)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-29
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 4,471 · **Forks**: 439 · **Open issues**: 2,559 · **Contributors**: 165
+- **Stars**: 4,479 · **Forks**: 440 · **Open issues**: 2,560 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 2356 · **Open PRs**: 22 · **Closed issues**: 2415 · **Open issues**: 144 · **Commits**: 10302
+- **Releases**: 90 · **Merged PRs**: 2357 · **Open PRs**: 23 · **Closed issues**: 2415 · **Open issues**: 145 · **Commits**: 10304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 8 | 941 | 19 | 926 | 97 | 14639 |
-| last60d | 2026-09-30 | 11 | 1048 | 21 | 1089 | 108 | 15389 |
-| 90d | 2026-08-31 | 15 | 1184 | 21 | 1270 | 121 | 15590 |
-| last180d | 2026-06-02 | 30 | 1642 | 22 | 1751 | 141 | 16744 |
-| 360d | 2025-12-04 | 77 | 2334 | 22 | 2385 | 144 | 18768 |
-| last720d | 2024-12-09 | 90 | 2354 | 22 | 2406 | 144 | 10302 |
+| 30d | 2026-10-31 | 8 | 942 | 20 | 924 | 98 | 14642 |
+| last60d | 2026-10-01 | 11 | 1047 | 22 | 1080 | 109 | 15392 |
+| 90d | 2026-09-01 | 15 | 1181 | 22 | 1265 | 120 | 15593 |
+| last180d | 2026-06-03 | 30 | 1624 | 23 | 1745 | 142 | 16747 |
+| 360d | 2025-12-05 | 76 | 2335 | 23 | 2385 | 145 | 18771 |
+| last720d | 2024-12-10 | 90 | 2355 | 23 | 2406 | 145 | 10304 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:04:27Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T05:43:03Z._
