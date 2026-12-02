@@ -1,0 +1,181 @@
+about:
+  description: "Agent Package Manager"
+  license: Apache-2.0
+  homepage: https://microsoft.github.io/apm/
+  head: 37fdcb3
+  archived: false
+  latestVersion: "v0.39.3"
+  latestRelease: "v0.39.3"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T19:42:21Z
+timeline:
+  created: 2025-09-18
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 
+popularity:
+  star: 4500
+  watcher: 10
+  fork: 439
+  release: 92
+  contributor: 166
+  pullRequest: 3034
+  issue: 2687
+language:
+  Python: 51297932
+  JavaScript: 485854
+  Shell: 329740
+  PowerShell: 177693
+  CSS: 37316
+  Makefile: 507
+  HTML: 295
+totalBytes: 52329337
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 10
+    mergedPR: 1042
+    openPR: 19
+    closedIssue: 1008
+    openIssue: 125
+    commit: 17706
+  last60d:
+    since: 2026-10-03
+    release: 12
+    mergedPR: 1136
+    openPR: 21
+    closedIssue: 1171
+    openIssue: 137
+    commit: 18456
+  last90d:
+    since: 2026-09-03
+    release: 17
+    mergedPR: 1270
+    openPR: 21
+    closedIssue: 1351
+    openIssue: 148
+    commit: 18657
+  last180d:
+    since: 2026-06-05
+    release: 30
+    mergedPR: 1718
+    openPR: 22
+    closedIssue: 1831
+    openIssue: 170
+    commit: 19811
+  last360d:
+    since: 2025-12-07
+    release: 78
+    mergedPR: 2440
+    openPR: 22
+    closedIssue: 2484
+    openIssue: 173
+    commit: 21835
+  last720d:
+    since: 2024-12-12
+    release: 92
+    mergedPR: 2460
+    openPR: 22
+    closedIssue: 2505
+    openIssue: 173
+    commit: 11960
+total:
+  release: 92
+  mergedPR: 2461
+  openPR: 22
+  closedIssue: 2514
+  openIssue: 173
+  commit: 11960
+---
+path: /home/runner/.x-repo/github.com/microsoft/apm
+collectedAt: 2026-12-02T19:42:44Z
+loc:
+  Python:
+    code: 1074046
+    comments: 43921
+    blanks: 193633
+    files: 3655
+  Json:
+    code: 93869
+    comments: 0
+    blanks: 0
+    files: 707
+  Yaml:
+    code: 16445
+    comments: 422
+    blanks: 87
+    files: 242
+  JavaScript:
+    code: 5774
+    comments: 227
+    blanks: 644
+    files: 27
+  Sh:
+    code: 5207
+    comments: 1093
+    blanks: 843
+    files: 28
+  PowerShell:
+    code: 3716
+    comments: 411
+    blanks: 437
+    files: 16
+  Jsx:
+    code: 1704
+    comments: 7
+    blanks: 128
+    files: 23
+  Css:
+    code: 744
+    comments: 28
+    blanks: 29
+    files: 2
+  Toml:
+    code: 305
+    comments: 17
+    blanks: 45
+    files: 5
+  RPMSpecfile:
+    code: 286
+    comments: 68
+    blanks: 23
+    files: 1
+  Html:
+    code: 12
+    comments: 0
+    blanks: 0
+    files: 1
+  TypeScript:
+    code: 9
+    comments: 0
+    blanks: 1
+    files: 1
+  Makefile:
+    code: 5
+    comments: 6
+    blanks: 3
+    files: 1
+  Svg:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 28528
+    blanks: 7523
+    files: 166
+  Text:
+    code: 0
+    comments: 620
+    blanks: 47
+    files: 37
+total:
+  code: 1204358
+  comments: 75633
+  blanks: 203629
+  files: 4913
+---
+
+---

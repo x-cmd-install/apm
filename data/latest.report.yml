@@ -2,112 +2,112 @@ about:
   description: "Agent Package Manager"
   license: Apache-2.0
   homepage: https://microsoft.github.io/apm/
-  head: 866ce03
+  head: 37fdcb3
   archived: false
-  latestVersion: "v0.39.1"
-  latestRelease: "v0.39.1"
+  latestVersion: "v0.39.3"
+  latestRelease: "v0.39.3"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T05:42:22Z
+  collectedAt: 2026-12-02T19:42:21Z
 timeline:
   created: 2025-09-18
-  lastCommit: 2026-11-29
-  lastVersion: 2026-11-26
-  lastRelease: 2026-11-26
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
   lastPrerelease: 
 popularity:
-  star: 4479
+  star: 4500
   watcher: 10
-  fork: 440
-  release: 90
+  fork: 439
+  release: 92
   contributor: 166
-  pullRequest: 2924
-  issue: 2560
+  pullRequest: 3034
+  issue: 2687
 language:
-  Python: 48284241
+  Python: 51297932
   JavaScript: 485854
   Shell: 329740
   PowerShell: 177693
   CSS: 37316
   Makefile: 507
   HTML: 295
-totalBytes: 49315646
+totalBytes: 52329337
 recent:
   last30d:
-    since: 2026-10-31
-    release: 8
-    mergedPR: 942
-    openPR: 20
-    closedIssue: 924
-    openIssue: 98
-    commit: 14642
+    since: 2026-11-02
+    release: 10
+    mergedPR: 1042
+    openPR: 19
+    closedIssue: 1008
+    openIssue: 125
+    commit: 17706
   last60d:
-    since: 2026-10-01
-    release: 11
-    mergedPR: 1047
-    openPR: 22
-    closedIssue: 1080
-    openIssue: 109
-    commit: 15392
+    since: 2026-10-03
+    release: 12
+    mergedPR: 1136
+    openPR: 21
+    closedIssue: 1171
+    openIssue: 137
+    commit: 18456
   last90d:
-    since: 2026-09-01
-    release: 15
-    mergedPR: 1181
-    openPR: 22
-    closedIssue: 1265
-    openIssue: 120
-    commit: 15593
+    since: 2026-09-03
+    release: 17
+    mergedPR: 1270
+    openPR: 21
+    closedIssue: 1351
+    openIssue: 148
+    commit: 18657
   last180d:
-    since: 2026-06-03
+    since: 2026-06-05
     release: 30
-    mergedPR: 1624
-    openPR: 23
-    closedIssue: 1745
-    openIssue: 142
-    commit: 16747
+    mergedPR: 1718
+    openPR: 22
+    closedIssue: 1831
+    openIssue: 170
+    commit: 19811
   last360d:
-    since: 2025-12-05
-    release: 76
-    mergedPR: 2335
-    openPR: 23
-    closedIssue: 2385
-    openIssue: 145
-    commit: 18771
+    since: 2025-12-07
+    release: 78
+    mergedPR: 2440
+    openPR: 22
+    closedIssue: 2484
+    openIssue: 173
+    commit: 21835
   last720d:
-    since: 2024-12-10
-    release: 90
-    mergedPR: 2355
-    openPR: 23
-    closedIssue: 2406
-    openIssue: 145
-    commit: 10304
+    since: 2024-12-12
+    release: 92
+    mergedPR: 2460
+    openPR: 22
+    closedIssue: 2505
+    openIssue: 173
+    commit: 11960
 total:
-  release: 90
-  mergedPR: 2357
-  openPR: 23
-  closedIssue: 2415
-  openIssue: 145
-  commit: 10304
+  release: 92
+  mergedPR: 2461
+  openPR: 22
+  closedIssue: 2514
+  openIssue: 173
+  commit: 11960
 ---
 path: /home/runner/.x-repo/github.com/microsoft/apm
-collectedAt: 2026-11-30T05:42:43Z
+collectedAt: 2026-12-02T19:42:44Z
 loc:
   Python:
-    code: 1012026
-    comments: 42478
-    blanks: 182851
-    files: 3485
+    code: 1074046
+    comments: 43921
+    blanks: 193633
+    files: 3655
   Json:
-    code: 89403
+    code: 93869
     comments: 0
     blanks: 0
-    files: 600
+    files: 707
   Yaml:
-    code: 15577
-    comments: 404
+    code: 16445
+    comments: 422
     blanks: 87
-    files: 238
+    files: 242
   JavaScript:
-    code: 5773
+    code: 5774
     comments: 227
     blanks: 644
     files: 27
@@ -131,15 +131,15 @@ loc:
     comments: 28
     blanks: 29
     files: 2
+  Toml:
+    code: 305
+    comments: 17
+    blanks: 45
+    files: 5
   RPMSpecfile:
     code: 286
     comments: 68
     blanks: 23
-    files: 1
-  Toml:
-    code: 211
-    comments: 17
-    blanks: 17
     files: 1
   Html:
     code: 12
@@ -163,20 +163,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 28159
-    blanks: 7438
-    files: 179
+    comments: 28528
+    blanks: 7523
+    files: 166
   Text:
     code: 0
-    comments: 318
-    blanks: 26
-    files: 20
+    comments: 620
+    blanks: 47
+    files: 37
 total:
-  code: 1136907
-  comments: 73501
-  blanks: 192713
-  files: 4624
+  code: 1204358
+  comments: 75633
+  blanks: 203629
+  files: 4913
 ---
 
 ---
-{"id":459672566,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPyZEpc4bZgv2","tag_name":"v0.39.1","target_commitish":"main","name":"v0.39.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-26T14:18:25Z","updated_at":"2026-11-26T16:44:48Z","published_at":"2026-11-26T16:41:14Z","assets":[{"id":796796106,"node_id":"RA_kwDOPyZEpc4vfiTK","name":"apm-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26003041,"digest":"sha256:d220db9fc7331cd7ac7fdcc2fced12a8f2482640b3863e343e332d7fbb4bd7c2","download_count":651,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:14Z"},{"id":796796110,"node_id":"RA_kwDOPyZEpc4vfiTO","name":"apm-darwin-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":90,"digest":"sha256:4104a5b8678e671ed249f1df0772674f55b26f9853798ea5441de9ce8e1566a2","download_count":109,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:12Z"},{"id":796796108,"node_id":"RA_kwDOPyZEpc4vfiTM","name":"apm-darwin-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27413523,"digest":"sha256:f69163c25c848504e661b1656b6e50218b45a9922932a376d6eaeb2ffc0615ee","download_count":21,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:13Z"},{"id":796796107,"node_id":"RA_kwDOPyZEpc4vfiTL","name":"apm-darwin-x86_64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":91,"digest":"sha256:8ee131cd813b038163b6e2522548024314dac9cea2397e5c73be39a1aa1c7aaf","download_count":14,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:12Z"},{"id":796796104,"node_id":"RA_kwDOPyZEpc4vfiTI","name":"apm-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":20968754,"digest":"sha256:06e142d76368aa4d8b1e933979b8260b16eaa41abbccbb6173d34be51754f429","download_count":260,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:13Z"},{"id":796796098,"node_id":"RA_kwDOPyZEpc4vfiTC","name":"apm-linux-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":89,"digest":"sha256:f9d5fe3e67be16ef98722622c83d7e2c8393f754304ff39c6d269bce3d55b204","download_count":134,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:12Z"},{"id":796796111,"node_id":"RA_kwDOPyZEpc4vfiTP","name":"apm-linux-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":20884089,"digest":"sha256:e6ee846e6625d2ed6e29a73273550e65b8482e6598d2ab3c24a9a68dc6678c17","download_count":3707,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:13Z"},{"id":796796102,"node_id":"RA_kwDOPyZEpc4vfiTG","name":"apm-linux-x86_64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":90,"digest":"sha256:35e3c3da7e620144ac4c463d4f928e82c79b688917f274a2405c51ed34e46d2e","download_count":983,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:12Z"},{"id":796796103,"node_id":"RA_kwDOPyZEpc4vfiTH","name":"apm-windows-x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22080348,"digest":"sha256:b1376a71f1e31499feaf2ce850fb0b511d7fcea20842204588d742b9020c460f","download_count":1236,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:13Z"},{"id":796796080,"node_id":"RA_kwDOPyZEpc4vfiSw","name":"apm-windows-x86_64.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":89,"digest":"sha256:c934dcad1eced5b33c50abceb3741f3d01224dc156fab54dfd149ca01159af64","download_count":587,"created_at":"2026-11-26T16:41:12Z","updated_at":"2026-11-26T16:41:12Z"}],"body":"- Fixes a false \"ref swap\" refusal when a marketplace pin moves from a tag to the same commit; `apm install --accept-ref-change` accepts a real change (#5526).\n- Agent links to a sibling skill now point at the deployed skill, not gitignored `apm_modules/`, so fresh clones keep working links (#5523).\n- Self-listed plugin files now lock at the plugin's commit, so `apm audit` no longer fails closed on them (#5525).\n\n**Full Changelog**: https://github.com/microsoft/apm/compare/v0.39.0...v0.39.1\n","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":465195751,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPyZEpc4bulLn","tag_name":"v0.39.3","target_commitish":"main","name":"v0.39.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T17:32:59Z","updated_at":"2026-12-01T18:10:35Z","published_at":"2026-12-01T18:10:31Z","assets":[{"id":818617205,"node_id":"RA_kwDOPyZEpc4wyxt1","name":"apm-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26453688,"digest":"sha256:0fd024c232239eff8ec075cd77eca3e7b3de2404e0fa6ee4ba5a74b3194e62b7","download_count":442,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:30Z"},{"id":818617210,"node_id":"RA_kwDOPyZEpc4wyxt6","name":"apm-darwin-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":90,"digest":"sha256:66e91c904891ada3147f0936157a0e5efd8bcd4c8c1228d855c627a7b5fe151a","download_count":96,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:29Z"},{"id":818617206,"node_id":"RA_kwDOPyZEpc4wyxt2","name":"apm-darwin-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27866391,"digest":"sha256:05e2fca98269683ec40029018aa745c1378203145a757d5ec1bf584f9be0f42e","download_count":8,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:30Z"},{"id":818617192,"node_id":"RA_kwDOPyZEpc4wyxto","name":"apm-darwin-x86_64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":91,"digest":"sha256:9feca2030eb7b101e2e11ecabc609c6cb1c5b047e10ef0eb07234a9bb5f2a2d7","download_count":7,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:29Z"},{"id":818617211,"node_id":"RA_kwDOPyZEpc4wyxt7","name":"apm-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":21414826,"digest":"sha256:82a2846deb1dfde8f1216508caec08bdf065ca4aa68ff8f75a07fd884f11d658","download_count":67,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:30Z"},{"id":818617199,"node_id":"RA_kwDOPyZEpc4wyxtv","name":"apm-linux-arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":89,"digest":"sha256:1a0de260811ddd4393056f6b05e8fed3470f1cbd1a85825a6a859067e9a9355e","download_count":34,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:29Z"},{"id":818617215,"node_id":"RA_kwDOPyZEpc4wyxt_","name":"apm-linux-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":21331302,"digest":"sha256:845442edf6139b8a6776373d1d8caf269be474272b84bc88cacc04e54553a478","download_count":1256,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:30Z"},{"id":818617191,"node_id":"RA_kwDOPyZEpc4wyxtn","name":"apm-linux-x86_64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":90,"digest":"sha256:2ba2a8b10b19dc32476c4bba7b812a1c8c3792944e396d76ccefbc7f187dad50","download_count":468,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:28Z"},{"id":818617212,"node_id":"RA_kwDOPyZEpc4wyxt8","name":"apm-windows-x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22528248,"digest":"sha256:adacf19df153ae588d1d9051730480b96a38307de483f2fab50a1136e6f2f6ce","download_count":868,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:30Z"},{"id":818617214,"node_id":"RA_kwDOPyZEpc4wyxt-","name":"apm-windows-x86_64.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":89,"digest":"sha256:a5755744b67e8ff0db2f5d0858ee3502596386ac639209c8023431883f8c0a5a","download_count":503,"created_at":"2026-12-01T18:10:28Z","updated_at":"2026-12-01T18:10:29Z"}],"body":"## [0.39.3] - 2026-12-01\n\n### Highlights\n\n- Installs resolve a dependency's commit through `git ls-remote` when the commits API is rate-limited or failing, on every host, so the lockfile never holds a dependency without its commit. (#5566, #5591)\n- Hook configs shared by a home-rooted project and `-g` keep each scope's entries, `-g` writes through dotfiles links you own and `uninstall -g` removes through them only what it wrote, and the hook entries you wrote or edited are kept. (#5598, #5645, #5677, #5684, #5720)\n- Git credentials stay on the host they were configured for, and a GitHub rate limit never sends one. (#5631, #5643)\n\nBefore you upgrade, skim the upgrade notes: some commands now stop with a named fix instead of continuing.\n\n### Upgrade notes\n\n- Use `-g` for dotfiles-managed hook configs: a home-rooted project refuses a linked hook config at install, uninstall and prune (exit 1), and `-g` refuses a link another user owns; at project scope, uninstall and prune refuse a link below the deploy root by name before any change. (#5598, #5720)\n- Add new MCP or hook config paths to `unmanaged_files.exclude`, or use `warn`: `unmanaged_files: deny` counts the configs an install writes, except `.claude/settings.local.json`. (closes #5472, #5453, #5482)\n- Set `COPILOT_CUSTOM_INSTRUCTIONS_DIRS` if you used `~/.copilot/AGENTS.md`: `apm compile -g` no longer writes it. (#5558)\n- On GHE.com, allow `https://api.<subdomain>.ghe.com` through your proxy or firewall: API requests go there instead of `/api/v3`. (#5581)\n- Set `GITHUB_URL` to a full `https://` URL; mixed-case hosts keep working. (#5606)\n- Run `apm approve <package>` again after reinstalling a package: `apm uninstall` removes its `executables.allow` approval, and `apm.yml` rewrites are atomic. (#5699)\n- Run `apm approve` once for MCP servers of a local package outside the project: it is now locked by relative path. (closes #5418, #5485)\n- Prefer `path` in marketplace sources: `github` sources honour `subdir` and `apm update` migrates a v0.39.2 root lock, while an invalid catalog subdirectory, traversal, `%2e` or a control character is refused by name. (#5638, #5676, #5615)\n\n### Changed\n\n- Repeat installs do less work: outside CI the first `apm install --frozen` after `apm install` takes the verified fast path, and each repository's refs are listed at most once per run. (#5423, #5605)\n- Failures name their exact fix: helper tools such as az and npm name the skipped project path, and upgrade failures name a full commit SHA, `mcp.trust_transitive: true`, a lockfile regeneration or the policy refusal. (#5481, #5484)\n\n### Fixed\n\n- Commit resolution: a rate-limited or failing commits API now falls back to `git ls-remote` on the same host, and unpinned virtual files follow the default branch; only if both fail does install stop, naming the dependency, instead of locking it without a commit. Artifactory is unchanged. (#5566, #5573, #5591, #5603)\n- Local bundles: withdrawing a bundle's approval no longer deletes a hook config or entry you edited; APM moves it, inactive and restorable, to `.apm/disabled-hooks/` (`$APM_HOME/disabled-hooks/` with `-g`), also on `apm install <bundle>`. (#5677, #5686, #5695)\n- Hook entries: uninstall keeps your own, byte-identical and shared entries and the scripts they run, and stops without changes on an edited, unrecorded or linked hook config; install removes entries a package no longer ships; a bare-string entry or undocumented event is skipped with one warning. (#5569, #5602, #5656, #5684, #5690, #5647, #5712, #5604, closes #5570, #5660, #5685)\n- Hook scopes: a home-rooted project and `-g` keep each other's entries through install, uninstall and prune, `apm install -g` no longer deploys `~/.apm/` twice (run `apm install` in `~` to restore it), and `apm audit --ci` checks only project entries. (#5645, #5648, #5654, #5674, closes #5658, #5688, #5662)\n- Hook commands: only commands that stay inside the package and use no shell expansion (`$(...)`, backticks, `eval`, here-docs, subshells) are deployed; rewrite others and rerun `apm install`. (#5600)\n- Config and lock files: a hook config that is not valid JSON is no longer overwritten, a leading BOM is kept, a FIFO or other non-regular lockfile, hook config or context file no longer hangs, and a crashed install's `apm.yml` is restored; the command names the file. (#5609, #5678, closes #5619, #5626, #5627, #5652, #5599, #5622, #5454, #5487)\n- Local packages and update: local packages install from read-only sources such as the Nix store, `apm update` redeploys a changed one, case-variant diamond paths install, and `apm install <pkg>` configures only the MCP servers it adds. (closes #5544, #5564, #5463, #5489, #5457, #5492, #5562, #5618)\n- Windows and user paths: `apm uninstall` retries a briefly held file on Windows and removes a symlink in a read-only `apm_modules` without following it; `apm install -g` keeps an unchanged recreated home's receipts, and `compile -g` explains a kept user root. (closes #5495, #5568, #5601, #5616, #5634, #5653, #5589)\n- Antigravity: `applyTo: \"**\"` rules render as always-on, hook commands are relative to `.agents/`, a hook whose matcher names no Antigravity tool (use names such as `run_command`) is skipped with a warning while the rest deploy, and uninstall removes its entries and scripts. (#5563, #5590, #5580, #5665)\n- Plugins, skills and git: native Claude plugins with displayName, documentation, support, privacy or terms URLs or a contained icon install, an agent's skill link points at the deployed copy, a warm partial git cache is reused, and an HTML ref listing fails with a named error. (#5715, #5535, #5623, closes #5687, #5689, #5640)\n\n### Security\n\n- Git credentials are scoped to the configured host; a redirect to a different host stops with a named error. (#5631)\n- Git commands APM starts never answer a credential prompt; a GitHub rate limit sends no credential, and anonymous-first requests read none until challenged. (#5643, #5679)\n\nFull list of changes: https://github.com/microsoft/apm/compare/v0.39.2...v0.39.3\n\n","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
