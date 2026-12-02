@@ -14,14 +14,14 @@ x install apm
 
 ## Code insight
 
-Total: **1,134,676** lines of code across **4378** files in the top 5 languages.
+Total: **1,202,125** lines of code across **4659** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,012,026 | 42,478 | 182,851 | 3485 |
-| Json | 89,403 | 0 | 0 | 600 |
-| Yaml | 15,577 | 404 | 87 | 238 |
-| JavaScript | 5,773 | 227 | 644 | 27 |
+| Python | 1,074,046 | 43,921 | 193,633 | 3655 |
+| Json | 93,869 | 0 | 0 | 707 |
+| Yaml | 16,445 | 422 | 87 | 242 |
+| JavaScript | 5,774 | 227 | 644 | 27 |
 | Sh | 5,207 | 1,093 | 843 | 28 |
 
 ## Source
@@ -32,43 +32,51 @@ Total: **1,134,676** lines of code across **4378** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.39.1` (2026-11-26)
-- **Last commit**: 2026-11-29
+- **Latest**: `v0.39.3` (2026-12-01)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 4,479 · **Forks**: 440 · **Open issues**: 2,560 · **Contributors**: 166
+- **Stars**: 4,500 · **Forks**: 439 · **Open issues**: 2,687 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 2357 · **Open PRs**: 23 · **Closed issues**: 2415 · **Open issues**: 145 · **Commits**: 10304
+- **Releases**: 92 · **Merged PRs**: 2461 · **Open PRs**: 22 · **Closed issues**: 2514 · **Open issues**: 173 · **Commits**: 11960
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 8 | 942 | 20 | 924 | 98 | 14642 |
-| last60d | 2026-10-01 | 11 | 1047 | 22 | 1080 | 109 | 15392 |
-| 90d | 2026-09-01 | 15 | 1181 | 22 | 1265 | 120 | 15593 |
-| last180d | 2026-06-03 | 30 | 1624 | 23 | 1745 | 142 | 16747 |
-| 360d | 2025-12-05 | 76 | 2335 | 23 | 2385 | 145 | 18771 |
-| last720d | 2024-12-10 | 90 | 2355 | 23 | 2406 | 145 | 10304 |
+| 30d | 2026-11-02 | 10 | 1042 | 19 | 1008 | 125 | 17706 |
+| last60d | 2026-10-03 | 12 | 1136 | 21 | 1171 | 137 | 18456 |
+| 90d | 2026-09-03 | 17 | 1270 | 21 | 1351 | 148 | 18657 |
+| last180d | 2026-06-05 | 30 | 1718 | 22 | 1831 | 170 | 19811 |
+| 360d | 2025-12-07 | 78 | 2440 | 22 | 2484 | 173 | 21835 |
+| last720d | 2024-12-12 | 92 | 2460 | 22 | 2505 | 173 | 11960 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [apm-darwin-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-darwin-arm64.tar.gz) | 24.8 MiB | `native/darwin/arm64` |
-| [apm-darwin-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-darwin-arm64.tar.gz.sha256) | 90 B | `native/darwin/arm64` |
-| [apm-darwin-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-darwin-x86_64.tar.gz) | 26.1 MiB | `native/darwin/x64` |
-| [apm-darwin-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-darwin-x86_64.tar.gz.sha256) | 91 B | `native/darwin/x64` |
-| [apm-linux-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-linux-arm64.tar.gz) | 20.0 MiB | `native/linux/arm64` |
-| [apm-linux-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-linux-arm64.tar.gz.sha256) | 89 B | `native/linux/arm64` |
-| [apm-linux-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-linux-x86_64.tar.gz) | 19.9 MiB | `native/linux/x64` |
-| [apm-linux-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-linux-x86_64.tar.gz.sha256) | 90 B | `native/linux/x64` |
-| [apm-windows-x86_64.zip](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-windows-x86_64.zip) | 21.1 MiB | `native/win/x64` |
-| [apm-windows-x86_64.zip.sha256](https://github.com/microsoft/apm/releases/download/v0.39.1/apm-windows-x86_64.zip.sha256) | 89 B | `native/win/x64` |
+| [apm-darwin-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-darwin-arm64.tar.gz) | 25.2 MiB | `native/darwin/arm64` |
+| [apm-darwin-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-darwin-arm64.tar.gz.sha256) | 90 B | `native/darwin/arm64` |
+| [apm-darwin-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-darwin-x86_64.tar.gz) | 26.6 MiB | `native/darwin/x64` |
+| [apm-darwin-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-darwin-x86_64.tar.gz.sha256) | 91 B | `native/darwin/x64` |
+| [apm-linux-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-linux-arm64.tar.gz) | 20.4 MiB | `native/linux/arm64` |
+| [apm-linux-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-linux-arm64.tar.gz.sha256) | 89 B | `native/linux/arm64` |
+| [apm-linux-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-linux-x86_64.tar.gz) | 20.3 MiB | `native/linux/x64` |
+| [apm-linux-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-linux-x86_64.tar.gz.sha256) | 90 B | `native/linux/x64` |
+| [apm-windows-x86_64.zip](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-windows-x86_64.zip) | 21.5 MiB | `native/win/x64` |
+| [apm-windows-x86_64.zip.sha256](https://github.com/microsoft/apm/releases/download/v0.39.3/apm-windows-x86_64.zip.sha256) | 89 B | `native/win/x64` |
+
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/apm). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.39.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -79,4 +87,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:43:03Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T19:42:53Z._
