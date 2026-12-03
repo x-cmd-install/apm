@@ -1,26 +1,3 @@
-- repo: homebrew
-  srcname: apm
-  visiblename: apm
-  version: 0.39.2
-  origversion: null
-  status: outdated
-  summary: Dependency manager for AI agent configuration
-- repo: homebrew
-  srcname: apm
-  visiblename: apm
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Dependency manager for AI agent configuration
-- repo: scoop
-  subrepo: main
-  binname: apm
-  visiblename: apm
-  version: 0.39.3
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: alt_p11
   srcname: apm
   binnames:
@@ -78,5 +55,28 @@
   summary: Agent Package Manager (microsoft/apm) built from git
   maintainers:
     - keemcophoff@aur
+  licenses:
+    - MIT
+- repo: homebrew
+  srcname: apm
+  visiblename: apm
+  version: 0.39.3
+  origversion: null
+  status: outdated
+  summary: Dependency manager for AI agent configuration
+- repo: homebrew
+  srcname: apm
+  visiblename: apm
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Dependency manager for AI agent configuration
+- repo: scoop
+  subrepo: main
+  binname: apm
+  visiblename: apm
+  version: 0.39.4
+  origversion: null
+  status: newest
   licenses:
     - MIT
