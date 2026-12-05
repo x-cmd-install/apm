@@ -38,22 +38,22 @@ Total: **1,203,535** lines of code across **4663** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,522 · **Forks**: 442 · **Open issues**: 2,712 · **Contributors**: 166
+- **Stars**: 4,522 · **Forks**: 444 · **Open issues**: 2,715 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 2467 · **Open PRs**: 53 · **Closed issues**: 2519 · **Open issues**: 193 · **Commits**: 11966
+- **Releases**: 93 · **Merged PRs**: 2467 · **Open PRs**: 53 · **Closed issues**: 2519 · **Open issues**: 196 · **Commits**: 11966
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 11 | 1044 | 50 | 996 | 145 | 17718 |
-| last60d | 2026-10-05 | 13 | 1142 | 52 | 1173 | 157 | 18468 |
-| 90d | 2026-09-05 | 18 | 1254 | 52 | 1339 | 166 | 18669 |
-| last180d | 2026-06-07 | 31 | 1718 | 53 | 1831 | 190 | 19823 |
-| 360d | 2025-12-09 | 78 | 2439 | 53 | 2488 | 193 | 21847 |
-| last720d | 2024-12-14 | 93 | 2466 | 53 | 2510 | 193 | 11966 |
+| 30d | 2026-11-05 | 11 | 1044 | 50 | 989 | 148 | 17718 |
+| last60d | 2026-10-06 | 13 | 1140 | 52 | 1165 | 159 | 18468 |
+| 90d | 2026-09-06 | 18 | 1237 | 52 | 1330 | 169 | 18669 |
+| last180d | 2026-06-08 | 31 | 1713 | 53 | 1827 | 193 | 19823 |
+| 360d | 2025-12-10 | 75 | 2439 | 53 | 2488 | 196 | 21847 |
+| last720d | 2024-12-15 | 93 | 2466 | 53 | 2510 | 196 | 11966 |
 
 ## Release assets
 
@@ -70,6 +70,14 @@ Total: **1,203,535** lines of code across **4663** files in the top 5 languages.
 | [apm-windows-x86_64.zip](https://github.com/microsoft/apm/releases/download/v0.39.4/apm-windows-x86_64.zip) | 21.5 MiB | `native/win/x64` |
 | [apm-windows-x86_64.zip.sha256](https://github.com/microsoft/apm/releases/download/v0.39.4/apm-windows-x86_64.zip.sha256) | 89 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/apm). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.39.4` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `apm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +87,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T12:29:32Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T05:39:48Z._
