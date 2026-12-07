@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 26462058,
       "digest": "sha256:32a2350052331b55f1c12f8dc9c847550c7e54922a3fbfc0e77536b5e4ddb357",
-      "download_count": 754,
+      "download_count": 906,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:06Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-darwin-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:fa5e180173146239c884037f955fbf30c627435d59072b412366ab59f10b7812",
-      "download_count": 193,
+      "download_count": 210,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:05Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-darwin-arm64.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 27875115,
       "digest": "sha256:9eb0aaeba050aefb101be49540504006dbd8501e59de6e19c4280c7183b6b3e1",
-      "download_count": 25,
+      "download_count": 32,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:06Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-darwin-x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:3d299ab0d3141da2853767eee6a7bb17d2c90f75d898061b3695f033cb0a053d",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:05Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-darwin-x86_64.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 21428822,
       "digest": "sha256:16e388d8c9da852e8f0f896009e784f6775bd6eaf709ce54e510f6d10725ab9b",
-      "download_count": 343,
+      "download_count": 488,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:06Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-linux-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:3120dfcf1202dc08b457147733e6104986359142a3750f00a5ff255a37fb6651",
-      "download_count": 184,
+      "download_count": 241,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:04Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-linux-arm64.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 21345378,
       "digest": "sha256:ecc3662ded71e3edf4ce667433139fded71f00c1a6a29f57e074001d8b3f4948",
-      "download_count": 3836,
+      "download_count": 5445,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:06Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-linux-x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:f811dc3b29f755d9b17936d082309d8bfff7c3eac17381d66ecb18d1ec8e142f",
-      "download_count": 1395,
+      "download_count": 1833,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:04Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-linux-x86_64.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 22536557,
       "digest": "sha256:9537cce19943df82a12e1fcb7e0bb7f1647ca24be16d607b2c14fcd09cb69448",
-      "download_count": 1391,
+      "download_count": 1524,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:06Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-windows-x86_64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:93d2a9d96b58e6a1abd671c97ce0aa7157f9e62703f3cd976c05c69352d36e5d",
-      "download_count": 750,
+      "download_count": 817,
       "created_at": "2026-12-02T20:47:04Z",
       "updated_at": "2026-12-02T20:47:05Z",
       "browser_download_url": "https://github.com/microsoft/apm/releases/download/v0.39.4/apm-windows-x86_64.zip.sha256"
