@@ -38,22 +38,22 @@ Total: **1,203,535** lines of code across **4663** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,524 · **Forks**: 445 · **Open issues**: 2,719 · **Contributors**: 166
+- **Stars**: 4,528 · **Forks**: 446 · **Open issues**: 2,722 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 2467 · **Open PRs**: 55 · **Closed issues**: 2519 · **Open issues**: 200 · **Commits**: 11966
+- **Releases**: 93 · **Merged PRs**: 2467 · **Open PRs**: 59 · **Closed issues**: 2519 · **Open issues**: 203 · **Commits**: 11966
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 11 | 1041 | 52 | 985 | 152 | 17386 |
-| last60d | 2026-10-07 | 13 | 1140 | 54 | 1160 | 163 | 18464 |
-| 90d | 2026-09-07 | 17 | 1229 | 54 | 1322 | 173 | 18590 |
-| last180d | 2026-06-09 | 31 | 1703 | 55 | 1818 | 197 | 19731 |
-| 360d | 2025-12-11 | 75 | 2438 | 55 | 2487 | 200 | 21836 |
-| last720d | 2024-12-16 | 93 | 2466 | 55 | 2510 | 200 | 11966 |
+| 30d | 2026-11-07 | 11 | 1040 | 56 | 983 | 155 | 17386 |
+| last60d | 2026-10-08 | 13 | 1139 | 58 | 1152 | 165 | 18464 |
+| 90d | 2026-09-08 | 16 | 1222 | 58 | 1310 | 175 | 18590 |
+| last180d | 2026-06-10 | 30 | 1690 | 59 | 1813 | 200 | 19731 |
+| 360d | 2025-12-12 | 75 | 2438 | 59 | 2486 | 203 | 21836 |
+| last720d | 2024-12-17 | 93 | 2466 | 59 | 2510 | 203 | 11966 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T05:20:58Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T05:44:52Z._
