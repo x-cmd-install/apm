@@ -1,3 +1,12 @@
+- repo: scoop
+  subrepo: main
+  binname: apm
+  visiblename: apm
+  version: 0.40.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: alt_p11
   srcname: apm
   binnames:
@@ -60,7 +69,7 @@
 - repo: homebrew
   srcname: apm
   visiblename: apm
-  version: 0.39.4
+  version: 0.40.0
   origversion: null
   status: newest
   summary: Dependency manager for AI agent configuration
@@ -71,12 +80,3 @@
   origversion: null
   status: rolling
   summary: Dependency manager for AI agent configuration
-- repo: scoop
-  subrepo: main
-  binname: apm
-  visiblename: apm
-  version: 0.39.4
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
