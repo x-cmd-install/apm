@@ -75,7 +75,7 @@
   subrepo: main
   binname: apm
   visiblename: apm
-  version: 0.41.0
+  version: 0.42.0
   origversion: null
   status: newest
   licenses:
