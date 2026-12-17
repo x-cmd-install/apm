@@ -60,7 +60,7 @@
 - repo: homebrew
   srcname: apm
   visiblename: apm
-  version: 0.40.3
+  version: 0.41.0
   origversion: null
   status: outdated
   summary: Dependency manager for AI agent configuration
