@@ -14,15 +14,15 @@ x install apm
 
 ## Code insight
 
-Total: **1,384,219** lines of code across **5467** files in the top 5 languages.
+Total: **1,436,064** lines of code across **5643** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,237,391 | 47,950 | 223,856 | 4212 |
-| Json | 110,702 | 0 | 0 | 954 |
-| Yaml | 17,949 | 554 | 99 | 246 |
-| JavaScript | 5,914 | 233 | 653 | 27 |
-| Sh | 5,250 | 1,116 | 847 | 28 |
+| Python | 1,285,303 | 49,540 | 233,377 | 4336 |
+| Json | 113,132 | 0 | 0 | 999 |
+| Yaml | 19,433 | 647 | 99 | 253 |
+| JavaScript | 5,915 | 233 | 653 | 27 |
+| Sh | 5,259 | 1,121 | 847 | 28 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,384,219** lines of code across **5467** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.42.0` (2026-12-15)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 4,598 · **Forks**: 464 · **Open issues**: 2,979 · **Contributors**: 177
+- **Stars**: 4,608 · **Forks**: 467 · **Open issues**: 3,007 · **Contributors**: 177
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 2950 · **Open PRs**: 116 · **Closed issues**: 2806 · **Open issues**: 173 · **Commits**: 16218
+- **Releases**: 99 · **Merged PRs**: 3030 · **Open PRs**: 145 · **Closed issues**: 2823 · **Open issues**: 184 · **Commits**: 17961
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 16 | 1370 | 114 | 1104 | 124 | 25227 |
-| last60d | 2026-10-18 | 19 | 1599 | 116 | 1389 | 136 | 26547 |
-| 90d | 2026-09-18 | 21 | 1660 | 116 | 1522 | 145 | 26929 |
-| last180d | 2026-06-20 | 34 | 2115 | 116 | 2049 | 165 | 28030 |
-| 360d | 2025-12-22 | 80 | 2920 | 116 | 2772 | 173 | 30204 |
-| last720d | 2024-12-27 | 99 | 2949 | 116 | 2797 | 173 | 16218 |
+| 30d | 2026-11-18 | 15 | 1433 | 143 | 1079 | 135 | 28920 |
+| last60d | 2026-10-19 | 19 | 1672 | 145 | 1396 | 147 | 30240 |
+| 90d | 2026-09-19 | 21 | 1740 | 145 | 1537 | 156 | 30622 |
+| last180d | 2026-06-21 | 34 | 2193 | 145 | 2064 | 176 | 31723 |
+| 360d | 2025-12-23 | 80 | 3000 | 145 | 2787 | 184 | 33897 |
+| last720d | 2024-12-28 | 99 | 3029 | 145 | 2814 | 184 | 17961 |
 
 ## Release assets
 
@@ -72,11 +72,11 @@ Total: **1,384,219** lines of code across **5467** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **7** distros on [repology.org](https://repology.org/project/apm). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+Reported by **7** distros on [repology.org](https://repology.org/project/apm). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `0.41.0` | ⚠️ outdated |
+| Homebrew | `0.42.0` | ✅ latest |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:17:09Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:37:32Z._
