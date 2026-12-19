@@ -14,15 +14,15 @@ x install apm
 
 ## 代码洞察
 
-合计: **1,436,064** 行代码（覆盖前 5 种语言、共 **5643** 个文件）。
+合计: **1,499,784** 行代码（覆盖前 5 种语言、共 **5936** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 1,285,303 | 49,540 | 233,377 | 4336 |
-| Json | 113,132 | 0 | 0 | 999 |
-| Yaml | 19,433 | 647 | 99 | 253 |
-| JavaScript | 5,915 | 233 | 653 | 27 |
-| Sh | 5,259 | 1,121 | 847 | 28 |
+| Python | 1,339,406 | 51,244 | 243,576 | 4510 |
+| Json | 117,843 | 0 | 0 | 1109 |
+| Yaml | 24,268 | 904 | 107 | 262 |
+| JavaScript | 5,922 | 234 | 653 | 27 |
+| Sh | 5,267 | 1,126 | 847 | 28 |
 
 ## 源代码
 
@@ -32,51 +32,45 @@ x install apm
 
 ## 发布
 
-- **最新版本**: `v0.42.0` (2026-12-15)
-- **最近提交**: 2026-12-17
-- **Release 含资产**: 10 个
+- **最新版本**: `v1.0.0` (2026-12-18)
+- **最近提交**: 2026-12-18
+- **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 4,608 · **Fork**: 467 · **开放 issue**: 3,007 · **贡献者**: 177
+- **Star**: 4,618 · **Fork**: 470 · **开放 issue**: 3,068 · **贡献者**: 177
 
 ## 累计统计
 
-- **发布数**: 99 · **已合并 PR**: 3030 · **开放 PR**: 145 · **已关闭 issue**: 2823 · **开放 issue**: 184 · **提交数**: 17961
+- **发布数**: 100 · **已合并 PR**: 3158 · **开放 PR**: 62 · **已关闭 issue**: 2882 · **开放 issue**: 186 · **提交数**: 20319
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 15 | 1433 | 143 | 1079 | 135 | 28920 |
-| last60d | 2026-10-19 | 19 | 1672 | 145 | 1396 | 147 | 30240 |
-| 90d | 2026-09-19 | 21 | 1740 | 145 | 1537 | 156 | 30622 |
-| last180d | 2026-06-21 | 34 | 2193 | 145 | 2064 | 176 | 31723 |
-| 360d | 2025-12-23 | 80 | 3000 | 145 | 2787 | 184 | 33897 |
-| last720d | 2024-12-28 | 99 | 3029 | 145 | 2814 | 184 | 17961 |
+| 30d | 2026-11-19 | 15 | 1504 | 60 | 1088 | 135 | 33096 |
+| last60d | 2026-10-20 | 19 | 1791 | 61 | 1448 | 148 | 34416 |
+| 90d | 2026-09-20 | 22 | 1865 | 62 | 1594 | 158 | 34798 |
+| last180d | 2026-06-22 | 35 | 2319 | 62 | 2120 | 178 | 35899 |
+| 360d | 2025-12-24 | 81 | 3128 | 62 | 2845 | 186 | 38073 |
+| last720d | 2024-12-29 | 100 | 3157 | 62 | 2873 | 186 | 20319 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [apm-darwin-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-darwin-arm64.tar.gz) | 26.1 MiB | `native/darwin/arm64` |
-| [apm-darwin-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-darwin-arm64.tar.gz.sha256) | 90 B | `native/darwin/arm64` |
-| [apm-darwin-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-darwin-x86_64.tar.gz) | 27.5 MiB | `native/darwin/x64` |
-| [apm-darwin-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-darwin-x86_64.tar.gz.sha256) | 91 B | `native/darwin/x64` |
-| [apm-linux-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-linux-arm64.tar.gz) | 21.4 MiB | `native/linux/arm64` |
-| [apm-linux-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-linux-arm64.tar.gz.sha256) | 89 B | `native/linux/arm64` |
-| [apm-linux-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-linux-x86_64.tar.gz) | 21.3 MiB | `native/linux/x64` |
-| [apm-linux-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-linux-x86_64.tar.gz.sha256) | 90 B | `native/linux/x64` |
-| [apm-windows-x86_64.zip](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-windows-x86_64.zip) | 22.4 MiB | `native/win/x64` |
-| [apm-windows-x86_64.zip.sha256](https://github.com/microsoft/apm/releases/download/v0.42.0/apm-windows-x86_64.zip.sha256) | 89 B | `native/win/x64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/apm) 上共有 **7** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.42.0` | ✅ latest |
+| [apm-darwin-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-darwin-arm64.tar.gz) | 26.9 MiB | `native/darwin/arm64` |
+| [apm-darwin-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-darwin-arm64.tar.gz.sha256) | 90 B | `native/darwin/arm64` |
+| [apm-darwin-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-darwin-x86_64.tar.gz) | 28.2 MiB | `native/darwin/x64` |
+| [apm-darwin-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-darwin-x86_64.tar.gz.sha256) | 91 B | `native/darwin/x64` |
+| [apm-linux-arm64.tar.gz](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-linux-arm64.tar.gz) | 22.1 MiB | `native/linux/arm64` |
+| [apm-linux-arm64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-linux-arm64.tar.gz.sha256) | 89 B | `native/linux/arm64` |
+| [apm-linux-x86_64.tar.gz](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-linux-x86_64.tar.gz) | 22.0 MiB | `native/linux/x64` |
+| [apm-linux-x86_64.tar.gz.sha256](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-linux-x86_64.tar.gz.sha256) | 90 B | `native/linux/x64` |
+| [apm-windows-x86_64.zip](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-windows-x86_64.zip) | 23.1 MiB | `native/win/x64` |
+| [apm-windows-x86_64.zip.sha256](https://github.com/microsoft/apm/releases/download/v1.0.0/apm-windows-x86_64.zip.sha256) | 89 B | `native/win/x64` |
+| [perf-budget-v1.0.0.json](https://github.com/microsoft/apm/releases/download/v1.0.0/perf-budget-v1.0.0.json) | 15.3 KiB | `other` |
+| [perf-budget-v1.0.0.md](https://github.com/microsoft/apm/releases/download/v1.0.0/perf-budget-v1.0.0.md) | 19.7 KiB | `other` |
 
 ## 改进这些数据
 
@@ -87,4 +81,4 @@ apm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T03:37:33Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T03:31:55Z._
