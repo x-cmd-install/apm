@@ -14,12 +14,12 @@ x install apm
 
 ## Code insight
 
-Total: **1,529,834** lines of code across **6125** files in the top 5 languages.
+Total: **1,532,147** lines of code across **6134** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,366,608 | 51,942 | 248,250 | 4600 |
-| Json | 120,336 | 0 | 0 | 1203 |
+| Python | 1,368,760 | 52,000 | 248,564 | 4603 |
+| Json | 120,497 | 0 | 0 | 1209 |
 | Yaml | 24,623 | 933 | 107 | 267 |
 | JavaScript | 5,922 | 234 | 653 | 27 |
 | Sh | 5,267 | 1,126 | 847 | 28 |
@@ -33,27 +33,27 @@ Total: **1,529,834** lines of code across **6125** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-12-18)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 4,639 · **Forks**: 487 · **Open issues**: 3,334 · **Contributors**: 183
+- **Stars**: 4,646 · **Forks**: 490 · **Open issues**: 3,380 · **Contributors**: 183
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 3258 · **Open PRs**: 118 · **Closed issues**: 3006 · **Open issues**: 328 · **Commits**: 20711
+- **Releases**: 100 · **Merged PRs**: 3262 · **Open PRs**: 135 · **Closed issues**: 3077 · **Open issues**: 303 · **Commits**: 20715
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 14 | 1203 | 116 | 826 | 273 | 19982 |
-| last60d | 2026-10-23 | 18 | 1852 | 117 | 1545 | 290 | 34655 |
-| 90d | 2026-09-23 | 22 | 1960 | 118 | 1705 | 299 | 35463 |
-| last180d | 2026-06-25 | 35 | 2401 | 118 | 2228 | 319 | 36454 |
-| 360d | 2025-12-27 | 81 | 3228 | 118 | 2969 | 328 | 38761 |
-| last720d | 2025-01-01 | 100 | 3257 | 118 | 2997 | 328 | 20711 |
+| 30d | 2026-11-23 | 13 | 1046 | 133 | 719 | 247 | 19990 |
+| last60d | 2026-10-24 | 18 | 1854 | 134 | 1611 | 266 | 34663 |
+| 90d | 2026-09-24 | 22 | 1964 | 135 | 1771 | 274 | 35471 |
+| last180d | 2026-06-26 | 35 | 2397 | 135 | 2294 | 294 | 36462 |
+| 360d | 2025-12-28 | 81 | 3232 | 135 | 3040 | 303 | 38769 |
+| last720d | 2025-01-02 | 100 | 3261 | 135 | 3068 | 303 | 20715 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:09:51Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:26:59Z._
