@@ -38,22 +38,22 @@ Total: **1,597,659** lines of code across **6422** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,689 · **Forks**: 528 · **Open issues**: 3,596 · **Contributors**: 214
+- **Stars**: 4,694 · **Forks**: 528 · **Open issues**: 3,597 · **Contributors**: 214
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 3441 · **Open PRs**: 117 · **Closed issues**: 3326 · **Open issues**: 270 · **Commits**: 22142
+- **Releases**: 102 · **Merged PRs**: 3441 · **Open PRs**: 118 · **Closed issues**: 3327 · **Open issues**: 270 · **Commits**: 22142
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 11 | 976 | 115 | 760 | 197 | 18969 |
-| last60d | 2026-11-01 | 20 | 2021 | 116 | 1817 | 234 | 37240 |
-| 90d | 2026-10-02 | 23 | 2115 | 117 | 1979 | 239 | 37998 |
-| last180d | 2026-07-04 | 34 | 2534 | 117 | 2505 | 259 | 38958 |
-| 360d | 2026-01-05 | 83 | 3411 | 117 | 3289 | 270 | 41346 |
-| last720d | 2025-01-10 | 100 | 3440 | 117 | 3317 | 270 | 22142 |
+| 30d | 2026-12-02 | 10 | 949 | 116 | 712 | 193 | 18969 |
+| last60d | 2026-11-02 | 20 | 2017 | 117 | 1810 | 233 | 37240 |
+| 90d | 2026-10-03 | 22 | 2111 | 118 | 1979 | 239 | 37998 |
+| last180d | 2026-07-05 | 34 | 2526 | 118 | 2500 | 258 | 38958 |
+| 360d | 2026-01-06 | 83 | 3411 | 118 | 3290 | 270 | 41346 |
+| last720d | 2025-01-11 | 100 | 3440 | 118 | 3318 | 270 | 22142 |
 
 ## Release assets
 
@@ -72,14 +72,6 @@ Total: **1,597,659** lines of code across **6422** files in the top 5 languages.
 | [perf-budget-v1.0.2.json](https://github.com/microsoft/apm/releases/download/v1.0.2/perf-budget-v1.0.2.json) | 15.0 KiB | `other` |
 | [perf-budget-v1.0.2.md](https://github.com/microsoft/apm/releases/download/v1.0.2/perf-budget-v1.0.2.md) | 18.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/apm). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.0.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `apm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +81,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T04:42:41Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T04:58:05Z._
