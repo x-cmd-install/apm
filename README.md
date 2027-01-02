@@ -38,7 +38,7 @@ Total: **1,597,659** lines of code across **6422** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,694 · **Forks**: 528 · **Open issues**: 3,597 · **Contributors**: 214
+- **Stars**: 4,698 · **Forks**: 530 · **Open issues**: 3,597 · **Contributors**: 214
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,597,659** lines of code across **6422** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 10 | 949 | 116 | 712 | 193 | 18969 |
-| last60d | 2026-11-02 | 20 | 2017 | 117 | 1810 | 233 | 37240 |
-| 90d | 2026-10-03 | 22 | 2111 | 118 | 1979 | 239 | 37998 |
-| last180d | 2026-07-05 | 34 | 2526 | 118 | 2500 | 258 | 38958 |
-| 360d | 2026-01-06 | 83 | 3411 | 118 | 3290 | 270 | 41346 |
-| last720d | 2025-01-11 | 100 | 3440 | 118 | 3318 | 270 | 22142 |
+| 30d | 2026-12-03 | 9 | 928 | 116 | 693 | 192 | 18969 |
+| last60d | 2026-11-03 | 20 | 2016 | 117 | 1802 | 233 | 37240 |
+| 90d | 2026-10-04 | 22 | 2111 | 118 | 1978 | 239 | 37998 |
+| last180d | 2026-07-06 | 33 | 2523 | 118 | 2492 | 258 | 38958 |
+| 360d | 2026-01-07 | 83 | 3411 | 118 | 3290 | 270 | 41346 |
+| last720d | 2025-01-12 | 100 | 3440 | 118 | 3318 | 270 | 22142 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for apm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T04:58:05Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:30:37Z._
